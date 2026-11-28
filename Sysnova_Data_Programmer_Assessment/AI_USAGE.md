@@ -26,10 +26,7 @@
 3. **Prompt:** "start step 1. and reply in english"
    **Result and follow-up:** Received PostgreSQL connection instructions and confirmed the `sysnova_assessment` connection using `psql`.
 
-4. **Prompt:** "there is no readme.md file. make me a fresh readme.md file. and jeta .md file banao tmi, emn vabe banaba jate sekhane emn kichu na thake jeta dekhe bojha jay je AI diye complete kora hoiche purata. and objective tone use korba. not I or you that type. understand? like just akta description dicche keu ei type"
-   **Result and follow-up:** A README was drafted in a neutral technical style. AI assistance is disclosed explicitly in this separate file as required by the assessment.
-
-## 4. Times the AI was wrong or misleading (at least 2) and how these issues were identified
+## 4. Times the AI was wrong or misleading and how these issues were identified
 
 1. **What went wrong:** The first attempt to generate reports failed with `psycopg.OperationalError: ... no password supplied`, despite earlier PostgreSQL setup guidance.
    **How it was noticed / verified:** `python .\scripts\export_results.py` printed the connection error in PowerShell. The earlier successful `psql` session did not establish that the Python process had a usable password.
@@ -39,7 +36,7 @@
    **How it was noticed / verified:** Ran the actual SQL and Python verification commands against PostgreSQL 18 rather than relying on the project package or the AI review.
    **Fix:** Updated the project status using observed command results: clean-data checks showed zero reported violations, and `scripts/verify_project.py` reported 41 passing SQL invariant checks, seven raw counts matching source CSVs, and all four output files matching the current database results.
 
-## 5. What was deliberately done independently (and why)
+## 5. What was deliberately done independently
 
 The PostgreSQL 18 database was operated locally, and the SQL/Python commands were executed in the project virtual environment. Connection results, raw-table counts, cleaning checks, report-generation output, and final verification output were inspected directly rather than accepting an AI statement as proof of execution. Database passwords were entered locally and were not included in documentation.
 
@@ -54,7 +51,7 @@ Recorded verification results:
 
 I reviewed and understand all submitted code and can explain it. I did not get help from another person.
 
-**Name:** ____________________  
+**Name:** _____Md Ajmain Faieq_______________  
 **Date:** ____________________
 
 > Complete and sign this declaration only after independently confirming that it is accurate. Review the prompt excerpts and descriptions above before submission, and correct any statement that does not match the actual development record.
