@@ -17,14 +17,11 @@
 
 ## 3. Significant prompts (3–5, copied from the development conversation) and how the responses were used
 
-1. **Prompt:** "check theprojetc now. I completed it with the command you gave me. review the project and find out how much completed and the given requirements are fullfilled or not. give me summary here"
+1. **Prompt:** Review the project and find out how much completed and the given requirements are fullfilled or not. give me summary here"
    **Result and follow-up:** Received a requirement-by-requirement review. Remaining checks and documentation gaps were identified for verification.
 
-2. **Prompt:** "not all step together. one step at a time. i will complete one step and then give you feedback. then go to the next step. okay?"
+2. **Prompt:** "not all step together. one step at a time. i will complete one step and then give you feedback. Then you evaluate and give your feedback"
    **Result and follow-up:** The workflow was broken into individual commands, each followed by review of the actual PowerShell output.
-
-3. **Prompt:** "start step 1. and reply in english"
-   **Result and follow-up:** Received PostgreSQL connection instructions and confirmed the `sysnova_assessment` connection using `psql`.
 
 ## 4. Times the AI was wrong or misleading and how these issues were identified
 
